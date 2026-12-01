@@ -43,7 +43,7 @@
       ? `<img src="${esc(p.image)}" alt="Screenshot of ${esc(p.title)}" loading="lazy" />`
       : `<span aria-hidden="true">${esc(p.emoji || "💻")}</span>`;
     const links = [
-      p.demo && `<a href="${esc(p.demo)}" target="_blank" rel="noopener">Live demo ↗</a>`,
+      p.demo && `<a href="${esc(p.demo)}" target="_blank" rel="noopener">${esc(p.demoLabel || "Live demo")} ↗</a>`,
       p.code && `<a href="${esc(p.code)}" target="_blank" rel="noopener">Source code ↗</a>`,
     ].filter(Boolean).join("");
     return `

@@ -10,6 +10,7 @@
  *    image       Optional path to a screenshot, e.g. "images/cookie.png"
  *    emoji       Shown instead of an image if you don't have one yet
  *    demo        Optional live-demo URL
+ *    demoLabel   Optional text for the demo link (default "Live demo")
  *    code        Optional source-code URL (e.g. GitHub repo)
  *    featured    true to pin it to the top with a "Featured" label
  */
@@ -21,8 +22,9 @@ const PROJECTS = [
     tags: ["JavaScript", "HTML / CSS", "Game"],
     year: "2026",
     emoji: "🍪",
-    demo: "",
-    code: "https://github.com/MixMaxMoo/CookieClickerGFEdition",
+    demo: "https://cookieclickergfedition.pages.dev/",
+    demoLabel: "Play it",
+    code: "", // repo is private — add the GitHub link here if you make it public
     featured: true,
   },
   {
