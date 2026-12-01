@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Max Builds — Portfolio</title>
+  <meta name="description" content="Max Builds: portfolio of programming projects, experiments and work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    try {
+      const t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">&lt;MaxBuilds /&gt;</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <p class="eyebrow mono">Hi, I'm Max. Welcome to</p>
+      <h1>Max Builds.</h1>
+      <h2 class="hero-sub">where I build <span class="typed" id="typed">games</span><span class="caret">|</span></h2>
+      <p class="lead">
+        I'm a programmer who enjoys turning ideas into things people can play with.
+        Below is a collection of projects I've built — from small experiments to full apps.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">See my work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <h2 class="section-title"><span class="mono">01.</span> About me</h2>
+      <div class="about-grid">
+        <div>
+          <p>
+            Write a few sentences about yourself here: where you're studying or working,
+            what got you into programming, and what kinds of problems you like to solve.
+          </p>
+          <p>
+            Mention what you're currently learning or working toward — recruiters and
+            collaborators love seeing curiosity and direction.
+          </p>
+        </div>
+        <ul class="stats">
+          <li><strong id="statProjects">0</strong><span>Projects</span></li>
+          <li><strong>5+</strong><span>Years coding</span></li>
+          <li><strong>∞</strong><span>Cups of coffee</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <h2 class="section-title"><span class="mono">02.</span> Skills &amp; tools</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="chips"><li>JavaScript</li><li>Python</li><li>HTML / CSS</li><li>C#</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Frameworks</h3>
+          <ul class="chips"><li>React</li><li>Node.js</li><li>Unity</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <ul class="chips"><li>Git &amp; GitHub</li><li>VS Code</li><li>Figma</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <h2 class="section-title"><span class="mono">03.</span> Projects</h2>
+      <div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container contact">
+      <h2 class="section-title"><span class="mono">04.</span> Get in touch</h2>
+      <p class="lead">
+        I'm open to new opportunities, collaborations, or just a chat about code.
+        My inbox is always open.
+      </p>
+      <a class="btn btn-primary" href="mailto:you@example.com">Say hello</a>
+      <ul class="socials">
+        <li><a href="https://github.com/MixMaxMoo" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Max Builds · Built from scratch with HTML, CSS &amp; JavaScript</div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
