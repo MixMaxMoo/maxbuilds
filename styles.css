@@ -146,7 +146,17 @@ img { max-width: 100%; display: block; }
 
 /* Skills */
 .skills { display: grid; gap: 16px; }
-@media (min-width: 720px) { .skills { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 600px) { .skills { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 980px) { .skills { grid-template-columns: repeat(4, 1fr); } }
+.lang-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.lang-list li { display: flex; justify-content: space-between; align-items: center; font-size: 0.95rem; }
+.level {
+  font-family: "JetBrains Mono", monospace; font-size: 0.75rem; font-weight: 600;
+  background: var(--accent-soft); color: var(--accent);
+  padding: 3px 10px; border-radius: 999px; min-width: 56px; text-align: center;
+}
+.cefr-note { margin: 14px 0 0; font-size: 0.75rem; color: var(--muted); }
+.cefr-note abbr { text-decoration: underline dotted; cursor: help; }
 .skill-group {
   background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 22px;
