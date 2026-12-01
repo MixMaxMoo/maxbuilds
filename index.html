@@ -52,17 +52,30 @@
 
     <!-- ABOUT -->
     <section id="about" class="section container">
-      <h2 class="section-title"><span class="mono">01.</span> About me</h2>
+      <h2 class="section-title"><span class="mono">01.</span> <span id="aboutTitle">About me</span></h2>
       <div class="about-grid">
         <div>
-          <p>
-            Write a few sentences about yourself here: where you're studying or working,
-            what got you into programming, and what kinds of problems you like to solve.
-          </p>
-          <p>
-            Mention what you're currently learning or working toward — recruiters and
-            collaborators love seeing curiosity and direction.
-          </p>
+          <!-- The language button only appears once the Norwegian text below has content. -->
+          <button class="lang-toggle" id="langToggle" type="button" hidden>Les på norsk</button>
+
+          <div class="about-text" id="aboutEn" lang="en">
+            <p>
+              Hi, my name is Max. I'm an 18-year-old from Bergen, Norway, currently studying
+              studiespesialiserende at Langhaugen VGS in Bergen. I have a burning passion for
+              everything computers and software, and like to think of myself as knowledgeable
+              and capable within this field.
+            </p>
+            <p>
+              I don't currently have a part-time job, but I'm actively looking for work
+              opportunities. I have done some volunteer work and have lots of experience in
+              leadership and management through my extracurriculars, such as scouts, sports
+              coaching and the student council.
+            </p>
+          </div>
+
+          <div class="about-text" id="aboutNo" lang="no" hidden>
+            <!-- NORSK TEKST HER -->
+          </div>
         </div>
         <ul class="stats">
           <li><strong id="statProjects">0</strong><span>Projects</span></li>

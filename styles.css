@@ -129,6 +129,13 @@ img { max-width: 100%; display: block; }
 .about-grid { display: grid; gap: 32px; }
 @media (min-width: 820px) { .about-grid { grid-template-columns: 1.6fr 1fr; align-items: start; } }
 .about-grid p { margin-top: 0; color: var(--muted); }
+.about-text { animation: fadeUp 0.3s ease both; }
+.lang-toggle {
+  font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer;
+  margin-bottom: 18px; padding: 6px 14px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+}
+.lang-toggle:hover { border-color: var(--accent); color: var(--accent); }
 .stats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .stats li {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);

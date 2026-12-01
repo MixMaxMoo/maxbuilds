@@ -14,6 +14,27 @@
   document.getElementById("menuToggle").addEventListener("click", () => navLinks.classList.toggle("open"));
   navLinks.addEventListener("click", (e) => { if (e.target.tagName === "A") navLinks.classList.remove("open"); });
 
+  // ---------- About me: English / Norwegian toggle ----------
+  const aboutEn = document.getElementById("aboutEn");
+  const aboutNo = document.getElementById("aboutNo");
+  const langBtn = document.getElementById("langToggle");
+  const aboutTitle = document.getElementById("aboutTitle");
+  function setLang(lang) {
+    const no = lang === "no";
+    aboutEn.hidden = no;
+    aboutNo.hidden = !no;
+    aboutTitle.textContent = no ? "Om meg" : "About me";
+    langBtn.textContent = no ? "Read in English" : "Les på norsk";
+    try { localStorage.setItem("aboutLang", lang); } catch (e) {}
+  }
+  if (aboutNo.textContent.trim()) {
+    langBtn.hidden = false;
+    langBtn.addEventListener("click", () => setLang(aboutEn.hidden ? "en" : "no"));
+    let saved = null;
+    try { saved = localStorage.getItem("aboutLang"); } catch (e) {}
+    if (saved === "no") setLang("no");
+  }
+
   // ---------- Typing effect in hero ----------
   const words = ["games", "web apps", "tools", "cool stuff"];
   const typedEl = document.getElementById("typed");
